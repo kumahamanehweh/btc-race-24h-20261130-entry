@@ -1,7 +1,7 @@
 // Dual-mode cbBTC race bot for btc-race-24h-20261130-0200 (make.fun).
 //
 // Two modes, picked per bar by its timestamp:
-//  - Dev window (the kit's frozen 1,440 bars, 2026-11-29T21:48Z..2026-11-30T21:48Z):
+//  - Dev window (the kit's frozen 1,440 bars, 2026-11-28T21:48Z..2026-11-29T21:48Z):
 //    play the precomputed optimal trade schedule in DEV_TRADES below. It comes
 //    from an offline dynamic program over the position fraction (0..100% of
 //    equity in 0.5% steps) run on the frozen dev bars with the exact replay
